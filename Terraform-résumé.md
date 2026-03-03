@@ -1,0 +1,49 @@
+
+<img width="4980" height="2353" alt="deepseek_mermaid_20260303_8e5e55" src="https://github.com/user-attachments/assets/27b8efce-395e-43c3-b77a-3b21399b7f3e" />
+
+# Concepts clés pour être opérationnel
+
+## 1. Comprendre le workflow essentiel
+
+# Les 4 commandes vitales
+terraform init      # Initialisation (à faire en premier)
+terraform plan      # Voir ce qui va changer
+terraform apply     # Appliquer les changements
+terraform destroy   # Supprimer l'infrastructure
+
+## 2. Maîtriser la structure de base
+
+# main.tf - Structure typique
+terraform {
+  required_version = ">= 1.0"
+  required_providers {
+    aws = {
+      source  = "hashicorp/aws"
+      version = "~> 4.0"
+    }
+  }
+}
+
+provider "aws" {
+  region = var.aws_region
+}
+
+resource "aws_instance" "web" {
+  ami           = data.aws_ami.ubuntu.id
+  instance_type = var.instance_type
+  
+  tags = {
+    Name = "WebServer"
+  }
+}
+
+variable "instance_type" {
+  description = "Type d'instance EC2"
+  type        = string
+  default     = "t2.micro"
+}
+
+output "instance_ip" {
+  value = aws_instance.web.public_ip
+}
+
