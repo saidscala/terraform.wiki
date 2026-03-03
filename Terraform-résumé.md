@@ -1,5 +1,19 @@
 
-<img width="4980" height="2353" alt="deepseek_mermaid_20260303_8e5e55" src="https://github.com/user-attachments/assets/27b8efce-395e-43c3-b77a-3b21399b7f3e" />
+# Checklist pour être opérationnel Comprendre la différence entre plan et apply
+
+Savoir utiliser les variables et outputs
+
+Maîtriser les commandes de base
+
+Comprendre le concept d'état (state)
+
+Savoir chercher une ressource dans le registry
+
+Connaître les meta-arguments (count, for_each, depends_on)
+
+Savoir importer une ressource existante
+
+Comprendre la sécurisation des données sensibles
 
 # Concepts clés pour être opérationnel
 
@@ -47,3 +61,4 @@ output "instance_ip" {
   value = aws_instance.web.public_ip
 }
 
+<img width="4980" height="2353" alt="deepseek_mermaid_20260303_8e5e55" src="https://github.com/user-attachments/assets/27b8efce-395e-43c3-b77a-3b21399b7f3e" />
