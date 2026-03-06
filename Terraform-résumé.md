@@ -1,4 +1,6 @@
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/7acdad69-9255-49a6-9afe-3b30eebc57a0" />
+
 # Checklist pour être opérationnel Comprendre la différence entre plan et apply
 
 Savoir utiliser les variables et outputs
