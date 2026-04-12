@@ -3,7 +3,7 @@ Welcome to the terraform wiki!
 installer terraform pour windows
 installer aws cli
 configurer compte aws sur terraform:
-- dans : iam/user/selectionner ou créer l'utilisateur qui sera utilisé
+- dans le compte aws sélctionner: iam/user/selectionner ou créer l'utilisateur qui sera utilisé
 - ajouter permission: AdministrationAccess
 - Create Access key: 
 
